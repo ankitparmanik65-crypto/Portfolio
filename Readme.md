@@ -74,7 +74,30 @@ A modern and responsive e-commerce web application built with React and Vite.
 
 [GitHub Repository](https://github.com/ankitparmanik65-crypto/Shopping-App)
 
-### 02 — AI Expense Tracker
+### 02 — ResuMatch AI
+
+A production-grade, AI-powered full-stack job and resume platform built with the MERN stack, featuring real-time notifications and intelligent matching.
+
+**Features:**
+
+* Role-based access (Candidate & Recruiter dashboards)
+* Custom Resume Parsing (PDF/DOCX)
+* AI Resume Feedback & ATS Scoring (Groq LLM)
+* Smart Job Matching & Candidate Analytics
+* AI Interview Prep & Cover Letter Generation
+* Real-time notifications & status updates (Socket.IO)
+* Interactive analytics charts (Recharts)
+* Secure JWT authentication
+* Dark / Light mode
+* Mobile responsive
+
+**Technologies:** React, Node.js, Express, MongoDB, Groq AI, Socket.IO, Vite
+
+[Live Demo](https://ai-powered-job-resume-platform-resu.vercel.app)
+
+[GitHub Repository](https://github.com/ankitparmanik65-crypto/AI-Powered-Job-Resume-Platform-ResumatchAI-)
+
+### 03 — AI Expense Tracker
 
 A production-grade, full-stack AI-powered personal finance platform built with the MERN stack.
 
@@ -103,7 +126,7 @@ A production-grade, full-stack AI-powered personal finance platform built with t
 
 [GitHub Repository](https://github.com/ankitparmanik65-crypto/AI-Expense-Tracker)
 
-### 03 — Rock Paper Scissors
+### 04 — Rock Paper Scissors
 
 A browser-based Rock Paper Scissors game built using JavaScript.
 
@@ -111,7 +134,7 @@ A browser-based Rock Paper Scissors game built using JavaScript.
 
 [Live Demo](https://rock-paper-scissors-game-mu-blond.vercel.app/)
 
-### 04 — Weather App
+### 05 — Weather App
 
 A JavaScript-based weather application that dynamically displays weather information.
 
@@ -119,7 +142,7 @@ A JavaScript-based weather application that dynamically displays weather informa
 
 [Live Demo](https://weather-app-jgae.vercel.app/)
 
-### 05 — Calculator App
+### 06 — Calculator App
 
 A functional calculator with a clean interface and JavaScript-based calculations.
 
@@ -127,7 +150,7 @@ A functional calculator with a clean interface and JavaScript-based calculations
 
 [Live Demo](https://calculator-ecru-mu-20.vercel.app/)
 
-### 06 — Currency Converter
+### 07 — Currency Converter
 
 A simple currency conversion application built with JavaScript.
 
@@ -135,7 +158,7 @@ A simple currency conversion application built with JavaScript.
 
 [Live Demo](https://currency-converter-app-tawny.vercel.app/)
 
-### 07 — Quiz App
+### 08 — Quiz App
 
 An interactive quiz application with questions, answers and score functionality.
 
@@ -143,7 +166,7 @@ An interactive quiz application with questions, answers and score functionality.
 
 [Live Demo](https://quiz-app-ankit-30a5.vercel.app/)
 
-### 08 — Responsive Login UI
+### 09 — Responsive Login UI
 
 A modern responsive login interface featuring a dark theme, golden glow effects, animations and floating labels.
 
@@ -151,7 +174,7 @@ A modern responsive login interface featuring a dark theme, golden glow effects,
 
 [Live Demo](https://responsive-login-form-ten.vercel.app/)
 
-### 09 — Google Clone
+### 10 — Google Clone
 
 A Google-inspired homepage created to practice HTML structure and CSS styling.
 
@@ -159,7 +182,7 @@ A Google-inspired homepage created to practice HTML structure and CSS styling.
 
 [Live Demo](https://google-clone-iota-murex.vercel.app/)
 
-### 10 — Twitter Clone
+### 11 — Twitter Clone
 
 A responsive Twitter-inspired interface built with Tailwind CSS.
 
