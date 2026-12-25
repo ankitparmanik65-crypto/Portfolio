@@ -606,7 +606,7 @@ textarea {
 }
 
 /* =========================
-   PROJECTS
+   PROJECTS (EQUAL HEIGHT FIX)
 ========================= */
 
 .projects-grid {
@@ -615,6 +615,8 @@ textarea {
   grid-template-columns: repeat(3, 1fr);
 
   gap: 20px;
+
+  align-items: stretch; /* ✅ Grid items ko equal height force karta hai */
 }
 
 .project-card {
@@ -631,6 +633,11 @@ textarea {
   overflow: hidden;
 
   transition: var(--transition);
+
+  /* ✅ Flexbox for equal height & bottom alignment */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
 .project-card:hover {
@@ -670,12 +677,16 @@ textarea {
   font-size: 1.4rem;
 
   margin-bottom: 20px;
+
+  flex-shrink: 0;
 }
 
 .project-card h3 {
   font-size: 1.3rem;
 
   margin-bottom: 10px;
+
+  min-height: 2.6rem; /* ✅ 2-line title space fix */
 }
 
 .project-card > p {
@@ -683,7 +694,9 @@ textarea {
 
   font-size: 0.9rem;
 
-  min-height: 75px;
+  flex-grow: 1; /* ✅ Description bachi hui jagah lega */
+
+  margin-bottom: 15px;
 }
 
 .tags {
@@ -693,7 +706,13 @@ textarea {
 
   gap: 7px;
 
-  margin: 20px 0;
+  margin: 10px 0 20px 0;
+
+  min-height: 85px; /* ✅ Tags area ki fixed minimum height */
+
+  align-content: flex-start;
+
+  flex-shrink: 0;
 }
 
 .tags span {
@@ -722,6 +741,11 @@ textarea {
   align-items: center;
 
   transition: var(--transition);
+
+  /* ✅ Link hamesha card ke bottom me rahega */
+  margin-top: auto;
+
+  align-self: flex-start;
 }
 
 .project-link:hover {
@@ -942,7 +966,6 @@ textarea {
   gap: 20px;
 
   padding-right: 70px;
-
 }
 
 .footer p {
@@ -957,7 +980,6 @@ textarea {
   gap: 10px;
 
   padding-right: 60px;
-
 }
 
 .footer-social a {
